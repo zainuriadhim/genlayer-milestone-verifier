@@ -90,3 +90,7 @@ Deploy `contracts/milestone_verifier.py` with GenLayer Studio or the GenLayer CL
 - Criteria quality matters: vague criteria produce `needs_more_evidence`, by design.
 
 Built for the GenLayer Builders program.
+## Deployed contract (studionet)
+
+- Contract: https://explorer-studio.genlayer.com/address/0xA4d9955234B1600D0545014bE042BD4aB45DAE39
+- Deploy transaction finalized on 2026-12-15: https://explorer-studio.genlayer.com/tx/0x68eae0beeaa285caf74a438ba4a676f42778077feb10a9b813d26dc9d1cca6ea
